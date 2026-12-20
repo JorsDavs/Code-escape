@@ -1,0 +1,6 @@
+{
+  "name": "Ossuary",
+  "description": "Realistic procedural 3D horror game character generator, pose inspector, and GLB model exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
